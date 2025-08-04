@@ -1,0 +1,93 @@
+/* src/assets/css/B2BCardSection.css */
+
+.b2b-card-section {
+  background-color: #011d32;
+  padding: 60px 20px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.b2b-card {
+  padding: 30px 25px;
+  border-radius: 6px;
+  color: white;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 350px;
+}
+
+.bg-dark {
+  background-color: #09263b;
+}
+
+.bg-light {
+  background-color: #0c3b74;
+}
+
+.b2b-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.green-line {
+  height: 4px;
+  width: 50px;
+  background-color: #3ae57f;
+  margin-bottom: 20px;
+}
+
+.b2b-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #f1f1f1;
+  flex-grow: 1;
+}
+
+.arrow-icon {
+  width: 35px;
+  height: 35px;
+  background-color: #3ae57f;
+  color: #011d32;
+  font-size: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  margin-top: 25px;
+}
+
+/* 🌐 Responsive Layout */
+
+@media (max-width: 1024px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .card-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .b2b-card {
+    padding: 20px;
+  }
+
+  .b2b-card h3 {
+    font-size: 18px;
+  }
+
+  .b2b-card p {
+    font-size: 14px;
+  }
+}

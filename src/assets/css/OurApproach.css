@@ -1,0 +1,92 @@
+.approach-section {
+  background-color: #07264c; /* Dark Blue */
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.approach-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.approach-image {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.approach-text-container {
+  max-width: 600px;
+  text-align: left;
+}
+
+.approach-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.approach-lead {
+  font-size: 1.1rem;
+  color: #ffffffcc;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.approach-text {
+  font-size: 1rem;
+  color: #dddddd;
+  line-height: 1.7;
+}
+
+.approach-quote {
+  margin-top: 60px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #7ed957;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Add this at the end of your CSS file */
+
+.approach-image left {
+  margin-top: -190px; /* Moves the image upward slightly */
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .approach-content {
+    flex-direction: column;
+  }
+
+  .approach-text-container {
+    text-align: center;
+  }
+
+  .approach-image {
+    width: 180px;
+    height: 180px;
+  }
+
+  .approach-heading {
+    font-size: 2rem;
+  }
+
+  .approach-quote {
+    font-size: 1.1rem;
+    margin-top: 40px;
+  }
+}

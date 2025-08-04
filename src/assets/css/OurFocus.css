@@ -1,0 +1,97 @@
+.focus-section {
+  padding: 80px 20px;
+  background: #f7f7f7;
+  text-align: center;
+}
+
+.focus-heading {
+  font-size: 36px;
+  color: #222;
+  margin-bottom: 40px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.focus-heading span {
+  color: #007bff;
+}
+
+.focus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.focus-item {
+  background-color: #fff;
+  padding: 25px 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.focus-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.focus-item img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.focus-item p {
+  font-size: 16px;
+  color: #444;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* 🔁 Responsive Tweaks */
+@media (max-width: 768px) {
+  .focus-heading {
+    font-size: 28px;
+  }
+
+  .focus-item img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .focus-item p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .focus-section {
+    padding: 60px 15px;
+  }
+
+  .focus-heading {
+    font-size: 24px;
+  }
+
+  .focus-grid {
+    gap: 20px;
+  }
+
+  .focus-item {
+    padding: 20px 15px;
+  }
+
+  .focus-item img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .focus-item p {
+    font-size: 14px;
+  }
+}

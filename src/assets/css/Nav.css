@@ -1,0 +1,145 @@
+/* Navbar Base */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(75, 101, 132);
+  color: #fff;
+  padding: 12px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-logo img {
+  width: 40px;
+  height: auto;
+}
+
+.navbar-logo span {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Links */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  padding: 8px 10px;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #4fd1c5;
+}
+
+.nav-active {
+  color: #4fd1c5;
+  border-bottom: 2px solid #4fd1c5;
+}
+
+/* Dropdown */
+.nav-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background-color: #1a2238;
+  border-radius: 6px;
+  padding: 10px;
+  min-width: 220px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 999;
+  display: none;
+  flex-direction: column;
+}
+
+.nav-dropdown:hover .dropdown-menu {
+  display: flex;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 8px 12px;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.dropdown-menu a:hover {
+  background-color: #293152;
+}
+
+/* Mobile Toggle */
+.navbar-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar-links {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    flex-direction: column;
+    background-color: #0b1120;
+    width: 100%;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 10px;
+    transform: translateY(-200%);
+    transition: transform 0.3s ease;
+  }
+
+  .navbar-links.active {
+    transform: translateY(0);
+  }
+
+  .navbar-toggle {
+    display: block;
+  }
+
+  /* Mobile Dropdown Fix */
+  .nav-dropdown {
+    width: 100%;
+  }
+
+  .nav-dropdown .dropdown-menu {
+    position: relative;
+    display: none;
+    background-color: transparent;
+    box-shadow: none;
+    padding-left: 15px;
+    margin-top: 5px;
+  }
+
+  .nav-dropdown:hover .dropdown-menu {
+    display: block;
+  }
+
+  .nav-dropdown .dropdown-menu a {
+    padding: 5px 0;
+    color: #ddd;
+  }
+}

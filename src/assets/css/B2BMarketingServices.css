@@ -1,0 +1,115 @@
+.b2b-hero {
+  position: relative;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  overflow: hidden;
+  transition: background-image 1s ease-in-out;
+}
+
+.b2b-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(10, 25, 47, 0.5);
+  z-index: 1;
+}
+
+.b2b-hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  padding: 0 20px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.b2b-left-text {
+  flex: 1;
+  color: white;
+}
+
+.b2b-left-text h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.b2b-green-bar {
+  display: block;
+  width: 40px;
+  height: 4px;
+  background-color: #1ca56f;
+  margin-bottom: 10px;
+}
+
+.b2b-right-box {
+  flex: 1;
+  background: rgba(0, 91, 187, 0.8);
+  padding: 30px;
+  border-radius: 5px;
+  color: white;
+  max-width: 500px;
+}
+
+.b2b-right-box h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.b2b-right-box p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.b2b-right-box button {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 10px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.b2b-right-box button:hover {
+  background: white;
+  color: #005bbb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .b2b-hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .b2b-left-text,
+  .b2b-right-box {
+    max-width: 100%;
+  }
+
+  .b2b-left-text h1 {
+    font-size: 32px;
+  }
+
+  .b2b-right-box h2 {
+    font-size: 22px;
+  }
+
+  .b2b-right-box {
+    margin-top: 20px;
+  }
+}
